@@ -24,6 +24,7 @@ Live demo: https://styledial.vercel.app
 - [React Router](https://reactrouter.com/) — client-side routing
 - [styled-components](https://styled-components.com/) — styling
 - [Framer Motion](https://www.framer.com/motion/) — animations
+- [react-svg](https://github.com/tanem/react-svg) — injects garment SVG artwork inline so part colors/visibility can be set directly on its DOM
 - [react-colorful](https://github.com/omgovich/react-colorful) — color picker
 - [@react-pdf/renderer](https://react-pdf.org/) / [react-pdf](https://github.com/wojtekmaj/react-pdf) — PDF generation and preview
 - [Axios](https://axios-http.com/) — HTTP client
@@ -33,7 +34,7 @@ Live demo: https://styledial.vercel.app
 ```
 src/
 ├── Api/                # Axios wrappers for the backend and color-name APIs
-├── animations/         # Framer Motion animation presets (fade, slide)
+├── animations/         # Framer Motion variant factories (fade, slide, fade+slide) and a shared `animated()` prop helper
 ├── components/
 │   ├── style/           # Shared styled-components (buttons, common layout)
 │   └── ui/               # Reusable UI (navbar, footer, modals, spinners, dialogs)
