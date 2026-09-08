@@ -41,7 +41,7 @@ src/
 ├── constants/           # Static lookup data (e.g. part/back relations)
 ├── helpers/             # SKU/config-key parsing, model helpers, PDF & image helpers
 ├── hooks/               # Custom hooks (e.g. responsive breakpoints)
-├── models/              # TypeScript interfaces (Model, Cart, Price)
+├── models/              # TypeScript interfaces (Model, Cart, Pdf)
 ├── pages/
 │   ├── Configurator/     # Configurator sub-views (model preview, options, price breakdown, color picker)
 │   ├── Final/             # Cart, price breakdown, PDF generation/download
