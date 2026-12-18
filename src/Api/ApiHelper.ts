@@ -6,7 +6,7 @@ import type { IPdfCartItem } from "../models/Pdf";
 // internal axios instance; not exported to avoid interfering with Fast Refresh
 const ApiAxios = axios.create({
   baseURL: `${import.meta.env.VITE_BACKEND_URL}`,
-  timeout: 50000,
+  timeout: 100000,
 
   validateStatus: function (status) {
     return status >= 200 && status <= 299;
